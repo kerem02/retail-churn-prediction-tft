@@ -50,18 +50,6 @@ We analyzed the ROC Curve to select an optimal decision threshold of **0.39** (s
 * **Optimization:** Optuna (NSGA-II)
 * **Visualization:** Matplotlib, Gradio
 
-# How to Run
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/your-username/retail-churn-prediction-tft.git](https://github.com/your-username/retail-churn-prediction-tft.git)
-    ```
-2.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-3.  **Run the pipeline:**
-    Start with `01_data_cleaning.ipynb` to process the raw data or proceed to `04_tft_pipeline.ipynb`.
-
 # Contributors
 * **Kerem Albayrak**
 * Halil Sağlam
@@ -69,4 +57,5 @@ We analyzed the ROC Curve to select an optimal decision threshold of **0.39** (s
 * Onat Kaan Atılgan
 
 ---
+
 *Note: Data used in this project is anonymized and strictly confidential under NDA protocols.*
