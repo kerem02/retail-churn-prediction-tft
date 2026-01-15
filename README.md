@@ -51,7 +51,7 @@ We analyzed the ROC Curve to select an optimal decision threshold of **0.39** (s
 * **Visualization:** Matplotlib, Gradio
 
 # Contributors
-* **Kerem Albayrak**
+* Kerem Albayrak
 * Halil Sağlam
 * Umut Can
 * Onat Kaan Atılgan
@@ -59,3 +59,4 @@ We analyzed the ROC Curve to select an optimal decision threshold of **0.39** (s
 ---
 
 *Note: Data used in this project is anonymized and strictly confidential under NDA protocols.*
+
